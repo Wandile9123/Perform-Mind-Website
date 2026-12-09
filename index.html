@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Wandile Mjekevu — Mental Performance Coach | Perform Mind</title>
-<meta name="description" content="Mental performance coaching for professional athletes. Lived experience, evidence-based practice. Former professional rugby player: Lions, Sharks, Stade Toulousain, USA Perpignan.">
+<meta name="description" content="Helping professional athletes perform on game day like they do in training.">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <link rel="canonical" href="https://performmind.com/">
@@ -15,13 +15,13 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://performmind.com/">
 <meta property="og:title" content="Wandile Mjekevu — Mental Performance Coach | Perform Mind">
-<meta property="og:description" content="Mental performance coaching for professional athletes. Lived experience, evidence-based practice. Former professional rugby player: Lions, Sharks, Stade Toulousain, USA Perpignan.">
+<meta property="og:description" content="Helping professional athletes perform on game day like they do in training.">
 <meta property="og:image" content="https://performmind.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Wandile Mjekevu — Mental Performance Coach | Perform Mind">
-<meta name="twitter:description" content="Mental performance coaching for professional athletes. Lived experience, evidence-based practice. Former professional rugby player: Lions, Sharks, Stade Toulousain, USA Perpignan.">
+<meta name="twitter:description" content="Helping professional athletes perform on game day like they do in training.">
 <meta name="twitter:image" content="https://performmind.com/og-image.png">
 <script type="application/ld+json">
 {
@@ -143,7 +143,7 @@
     font-family:'Outfit',sans-serif;
     font-size:clamp(27px,3.8vw,40px); letter-spacing:-0.02em;
     font-weight:600; line-height:1.15;
-    color:var(--ember); margin-bottom:24px; max-width:740px;
+    color:var(--white); margin-bottom:24px; max-width:760px;
     opacity:0; animation:fadeUp 0.8s ease forwards 0.3s;
   }
   .hero-title {
@@ -398,10 +398,17 @@
   .ap-fw-title .accent { color:var(--ember); font-style:italic; }
   .ap-fw-sub {
     font-size:15px; color:var(--white); margin-bottom:40px;
-    max-width:480px; line-height:1.7;
+    max-width:660px; line-height:1.7;
   }
   .oc-grid {
     display:grid; grid-template-columns:1fr 1fr; gap:2px;
+  }
+  .oc-grid.three { grid-template-columns:repeat(3,1fr); }
+  .ap-skills { margin-top:46px; }
+  .ap-closing {
+    margin-top:26px; max-width:660px;
+    font-size:15px; line-height:1.8; color:var(--white);
+    border-left:3px solid var(--ember); padding-left:20px;
   }
   .oc-card {
     background:var(--bg-raised);
@@ -673,7 +680,7 @@
     .about-photo-wrap { position:static !important; }
     .about-photo-wrap::after { display:none !important; }
     .about-photo { aspect-ratio:4/5; }
-    .oc-grid { grid-template-columns:1fr; }
+    .oc-grid, .oc-grid.three { grid-template-columns:1fr; }
     .creds-grid { grid-template-columns:1fr; }
     .cred-label { font-size:12px; }
     .cred-value { font-size:16px; }
@@ -717,11 +724,41 @@
     <span>Scroll</span>
   </div>
   <div class="hero-inner">
-    <h1 class="hero-label">Performance Psychology. Learning. Development.</h1>
-    <p class="hero-sub">Build the capacity to learn faster, perform under pressure, and thrive in elite sport.</p>
+    <h1 class="hero-label">Perform on game day like you do in training.</h1>
+    <p class="hero-sub">One mistake shouldn't cost you the next twenty minutes. I help athletes make sure it doesn't.</p>
     <div class="hero-actions">
       <a href="#contact" class="btn-primary">Book a Discovery Call</a>
       <a href="#approach" class="btn-ghost">Explore My Approach</a>
+    </div>
+  </div>
+</section>
+
+<!-- WHO -->
+<section class="who">
+  <div class="wrap sec-pad">
+    <p class="section-eyebrow">Who This Is For</p>
+    <h2 class="section-title">This work is<br><span class="dim">for you if</span></h2>
+    <div class="who-list">
+    <div class="who-row">
+      <span class="who-arrow">→</span>
+      <p class="who-text">You perform below your level when it matters most, <span>and you know there's more in you.</span></p>
+    </div>
+    <div class="who-row">
+      <span class="who-arrow">→</span>
+      <p class="who-text">You carry mistakes longer than you should, <span>one error becomes a spiral that ruins the next 20 minutes.</span></p>
+    </div>
+    <div class="who-row">
+      <span class="who-arrow">→</span>
+      <p class="who-text">Confidence feels fragile, <span>dependent on form, results, or what others think.</span></p>
+    </div>
+    <div class="who-row">
+      <span class="who-arrow">→</span>
+      <p class="who-text">You're navigating injury, a career transition, or a loss of identity in your sport.</p>
+    </div>
+    <div class="who-row">
+      <span class="who-arrow">→</span>
+      <p class="who-text">You're a coach or club looking for a <span>systematic approach to collective mental performance.</span></p>
+    </div>
     </div>
   </div>
 </section>
@@ -755,7 +792,7 @@
           </div>
           <div class="cred-item">
             <p class="cred-label">Approach</p>
-            <p class="cred-value">Adapt. Learn. Act.</p>
+            <p class="cred-value">Focus. Intention. Self-regulation.</p>
           </div>
           <div class="cred-item">
             <p class="cred-label">Languages</p>
@@ -833,51 +870,37 @@
 <section class="approach" id="approach">
   <div class="wrap sec-pad">
     <p class="section-eyebrow">My Approach</p>
-    <h2 class="ap-title">
-      Perform at your best.<br>
-      <span class="accent">Adapt. Learn. Act.</span>
-    </h2>
+    <h2 class="ap-title">How I help you close the gap</h2>
     <div class="ap-intro">
-      <p class="lead">Performance excellence is the capacity to continually adapt, learn, and act effectively within dynamic environments.</p>
+      <p class="lead">The gap between training and game day isn't about talent or effort. It's about what happens in your head under pressure, and that can be trained.</p>
     </div>
 
-    <div class="ap-framework">
-      <h3 class="ap-fw-title">A holistic framework. <span class="accent">Four key outcomes.</span></h3>
-      <p class="ap-fw-sub">Everything we do is aligned to the four outcomes that drive long-term performance excellence.</p>
-      <div class="oc-grid">
-    <div class="oc-card">
-      <div class="oc-icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
-      <div class="oc-head">
-        <h3 class="oc-title">Availability</h3>
-        <p class="oc-sub">Be ready to train. Be ready to compete.</p>
+    <div class="ap-skills">
+      <p class="ap-fw-sub">My work is built on three mental skills:</p>
+      <div class="oc-grid three">
+        <div class="oc-card">
+          <div class="oc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="2.5"/></svg></div>
+          <div class="oc-head">
+            <h3 class="oc-title">Focus</h3>
+          </div>
+          <p class="oc-desc">Stay locked into what matters right now, the next action, not the last mistake or the scoreboard. Most lost momentum starts with attention drifting to the wrong thing.</p>
+        </div>
+        <div class="oc-card">
+          <div class="oc-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M16.2 7.8l-2.9 6.4-6.4 2.9 2.9-6.4 6.4-2.9z"/></svg></div>
+          <div class="oc-head">
+            <h3 class="oc-title">Intention</h3>
+          </div>
+          <p class="oc-desc">Play on purpose. Know what you're trying to do and why, so you're driving the game instead of reacting to it.</p>
+        </div>
+        <div class="oc-card">
+          <div class="oc-icon"><svg viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3"/><path d="M1 14h6M9 8h6M17 16h6"/></svg></div>
+          <div class="oc-head">
+            <h3 class="oc-title">Self-regulation</h3>
+          </div>
+          <p class="oc-desc">Manage your internal state under pressure, the nerves, the frustration, the adrenaline, and reset fast when things don't go your way.</p>
+        </div>
       </div>
-      <p class="oc-desc">Optimise your physical and mental wellbeing so you can consistently show up and contribute when it matters.</p>
-    </div>
-    <div class="oc-card">
-      <div class="oc-icon"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-      <div class="oc-head">
-        <h3 class="oc-title">Performance</h3>
-        <p class="oc-sub">Execute under pressure. Make it count.</p>
-      </div>
-      <p class="oc-desc">Develop the focus, confidence, and decision-making to perform your best in training and in competition.</p>
-    </div>
-    <div class="oc-card">
-      <div class="oc-icon"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div>
-      <div class="oc-head">
-        <h3 class="oc-title">Development</h3>
-        <p class="oc-sub">Keep improving. Stay ahead.</p>
-      </div>
-      <p class="oc-desc">Build your skills, knowledge, and self-awareness to grow continuously and reach your full potential.</p>
-    </div>
-    <div class="oc-card">
-      <div class="oc-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-      <div class="oc-head">
-        <h3 class="oc-title">Integration</h3>
-        <p class="oc-sub">Belong. Connect. Contribute.</p>
-      </div>
-      <p class="oc-desc">Navigate transitions and build strong relationships so you can thrive in any environment.</p>
-    </div>
-      </div>
+      <p class="ap-closing">Underneath all three is learning: getting better at reading yourself and adapting, so these become instincts rather than things you have to think about.</p>
     </div>
 
     <div class="diff-band">
@@ -907,6 +930,18 @@
       </div>
     </div>
 
+    <div class="ap-framework">
+      <h3 class="ap-fw-title">The bigger picture: for coaches and clubs</h3>
+      <p class="ap-fw-sub">For teams and organisations, individual mental skills sit inside a wider performance picture. I work across four outcomes that drive long-term performance:</p>
+      <div class="oc-grid">
+    <div class="oc-card">
+      <div class="oc-icon"><svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
+      <div class="oc-head">
+        <h3 class="oc-title">Availability</h3>
+        <p class="oc-sub">Be ready to train. Be ready to compete.</p>
+      </div>
+    </div>
+
     <div class="banner-cta">
       <span class="banner-q">Ready to elevate your mental game?</span>
       <a href="#contact" class="banner-a">Let's build your edge <span>→</span></a>
@@ -914,35 +949,6 @@
   </div>
 </section>
 
-<!-- WHO -->
-<section class="who">
-  <div class="wrap sec-pad">
-    <p class="section-eyebrow">Who This Is For</p>
-    <h2 class="section-title">This work is<br><span class="dim">for you if</span></h2>
-    <div class="who-list">
-    <div class="who-row">
-      <span class="who-arrow">→</span>
-      <p class="who-text">You perform below your level when it matters most, <span>and you know there's more in you.</span></p>
-    </div>
-    <div class="who-row">
-      <span class="who-arrow">→</span>
-      <p class="who-text">You carry mistakes longer than you should, <span>one error becomes a spiral that ruins the next 20 minutes.</span></p>
-    </div>
-    <div class="who-row">
-      <span class="who-arrow">→</span>
-      <p class="who-text">Confidence feels fragile, <span>dependent on form, results, or what others think.</span></p>
-    </div>
-    <div class="who-row">
-      <span class="who-arrow">→</span>
-      <p class="who-text">You're navigating injury, a career transition, or a loss of identity in your sport.</p>
-    </div>
-    <div class="who-row">
-      <span class="who-arrow">→</span>
-      <p class="who-text">You're a coach or club looking for a, <span>systematic approach to collective mental performance.</span></p>
-    </div>
-    </div>
-  </div>
-</section>
 
 <!-- CONTACT -->
 <section class="contact" id="contact">
